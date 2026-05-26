@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+    <title>Meu Mercadinho Infantil</title>
+  </head>
+  <body>
+    <h1>🏪 Meu Mercadinho</h1>
+
+    <div class="esteira" id="esteira-produtos"></div>
+
+    <div class="registradora">
+      <div class="tela-caixa" id="total-caixa">Total: R$ 0.00</div>
+
+      <div id="mensagem-caixa">Passe o primeiro item!</div>
+
+      <button
+        id="btn-proximo"
+        onclick="novaVenda()"
+        style="
+          display: none;
+          font-size: 28px;
+          background-color: #4caf50;
+          color: white;
+          border: none;
+          border-radius: 15px;
+          padding: 15px;
+          cursor: pointer;
+          font-weight: bold;
+          box-shadow: 0px 6px 0px #388e3c;
+          width: 85%;
+          margin-bottom: 20px;
+        "
+      >
+        🔔 PRÓXIMO CLIENTE
+      </button>
+
+      <div class="controles" id="painel-controles">
+        <input type="text" id="valor-item" placeholder="R$ 0.00" readonly />
+
+        <div class="teclado-numerico">
+          <button type="button" onclick="digitarNumero('7')">7</button>
+          <button type="button" onclick="digitarNumero('8')">8</button>
+          <button type="button" onclick="digitarNumero('9')">9</button>
+          <button type="button" onclick="digitarNumero('4')">4</button>
+          <button type="button" onclick="digitarNumero('5')">5</button>
+          <button type="button" onclick="digitarNumero('6')">6</button>
+          <button type="button" onclick="digitarNumero('1')">1</button>
+          <button type="button" onclick="digitarNumero('2')">2</button>
+          <button type="button" onclick="digitarNumero('3')">3</button>
+          <button type="button" class="btn-limpar" onclick="limparTeclado()">
+            C
+          </button>
+          <button type="button" onclick="digitarNumero('0')">0</button>
+          <button type="button" onclick="digitarNumero('.')">.</button>
+        </div>
+
+        <button onclick="passarItem()" class="btn-confirmar">
+          Confirmar Item 🛒
+        </button>
+      </div>
+    </div>
+
+    <div class="painel-acumulado">
+      <h2>💰 Cofre do Mercadinho</h2>
+      <div class="faturamento-total" id="faturamento-total">
+        Total Ganho: R$ 0.00
+      </div>
+      <div class="conteudo-cofre">
+        <img
+          src="img/moeda-ouro.png"
+          alt="Saco de Ouro"
+          class="saco-dinheiro"
+          id="imagem-saco"
+        />
+      </div>
+    </div>
+
+    <script src="script/script.js"></script>
+  </body>
+</html>
