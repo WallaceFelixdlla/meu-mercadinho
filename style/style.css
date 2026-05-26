@@ -2,7 +2,7 @@ body {
             font-family: 'Arial', sans-serif;
             background-color: #ffeb3b; 
             margin: 0;
-            padding: 15px;
+            padding: 10px; /* Reduzido para ganhar espaço de tela */
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -12,40 +12,41 @@ body {
 
         h1 {
             color: #e91e63; 
-            text-shadow: 3px 3px #fff;
-            font-size: 6vw; 
-            max-size: 50px;
-            margin: 10px 0;
+            text-shadow: 2px 2px #fff;
+            font-size: 24px; /* Fixado menor para não roubar espaço vertical */
+            margin: 5px 0 10px 0;
         }
 
+        /* Esteira encolhida e otimizada */
         .esteira {
             background-color: #ffffff;
-            border: 8px solid #4caf50; 
-            border-radius: 25px;
+            border: 6px solid #4caf50; 
+            border-radius: 20px;
             width: 100%;
-            max-width: 950px;
-            min-height: 220px; 
+            max-width: 700px; /* Reduzido de 950px para 700px */
+            min-height: 140px; /* Mais baixa para caber na viewport do tablet */
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 15px; 
-            padding: 20px;
-            box-shadow: 0px 10px 0px #388e3c;
-            margin-bottom: 25px;
+            gap: 10px; 
+            padding: 12px;
+            box-shadow: 0px 6px 0px #388e3c;
+            margin-bottom: 15px;
             box-sizing: border-box;
             flex-wrap: wrap; 
         }
 
+        /* Cards de produtos compactos */
         .produto-card {
             background-color: #f1f8e9;
-            border: 4px solid #8bc34a;
-            border-radius: 20px;
-            padding: 15px;
+            border: 3px solid #8bc34a;
+            border-radius: 15px;
+            padding: 8px;
             text-align: center;
-            width: 28%; 
-            min-width: 130px; 
-            max-width: 180px;
-            box-shadow: 0px 5px 0px #8bc34a;
+            width: 22%; /* Menor para organizar melhor horizontalmente */
+            min-width: 100px; 
+            max-width: 125px;
+            box-shadow: 0px 4px 0px #8bc34a;
             animation: entrarEsteira 0.5s ease-out forwards;
             transition: all 0.5s ease; 
             box-sizing: border-box;
@@ -53,27 +54,28 @@ body {
 
         .produto-card img {
             width: 100%; 
-            max-height: 110px;
+            max-height: 65px; /* Imagens menores para não estourarem a altura */
             object-fit: contain;
         }
 
         .produto-card p {
-            margin: 5px 0 0 0;
+            margin: 3px 0 0 0;
             font-weight: bold;
             color: #333;
-            font-size: 1.2rem; 
+            font-size: 0.9rem; /* Fonte reduzida */
         }
 
+        /* Caixa Registradora sob medida para Tablet */
         .registradora {
             background-color: #00bcd4; 
-            border: 8px solid #0097a7;
-            border-radius: 25px;
-            padding: 20px;
+            border: 6px solid #0097a7;
+            border-radius: 20px;
+            padding: 12px;
             width: 100%;
-            max-width: 500px; 
+            max-width: 380px; /* Reduzido de 500px para 380px */
             text-align: center;
-            box-shadow: 0px 10px 0px #00838f;
-            margin-bottom: 25px;
+            box-shadow: 0px 6px 0px #00838f;
+            margin-bottom: 15px;
             box-sizing: border-box;
         }
 
@@ -81,133 +83,133 @@ body {
             background-color: #222;
             color: #0f0; 
             font-family: 'Courier New', monospace;
-            font-size: 2rem; 
+            font-size: 1.6rem; /* Visor mais discreto */
             font-weight: bold;
-            padding: 15px;
-            border-radius: 15px;
-            margin-bottom: 15px;
-            box-shadow: inset 0px 0px 15px #000;
+            padding: 10px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+            box-shadow: inset 0px 0px 10px #000;
         }
 
         #mensagem-caixa {
             background-color: #111; 
             color: #ffeb3b; 
             font-family: 'Courier New', monospace;
-            padding: 15px; 
-            margin-bottom: 15px; 
-            border-radius: 10px; 
-            font-size: 1.3rem; 
+            padding: 10px; 
+            margin-bottom: 10px; 
+            border-radius: 8px; 
+            font-size: 1.1rem; 
             font-weight: bold;
-            min-height: 35px;
+            min-height: 25px;
         }
         
         .controles input {
-            font-size: 1.8rem; 
+            font-size: 1.4rem; 
             width: 85%;
-            padding: 12px;
+            padding: 8px;
             text-align: center;
-            border: 4px solid #0097a7;
-            border-radius: 15px;
-            margin-bottom: 20px;
+            border: 3px solid #0097a7;
+            border-radius: 10px;
+            margin-bottom: 12px;
             font-weight: bold;
             background-color: #fff;
             color: #333;
         }
 
-        /* Grade do Teclado Numérico */
+        /* Teclado Numérico Ajustado */
         .teclado-numerico {
             display: grid;
             grid-template-columns: repeat(3, 1fr); 
-            gap: 12px; 
+            gap: 8px; /* Menos espaço entre os botões */
             width: 85%;
-            margin: 0 auto 20px auto;
+            margin: 0 auto 12px auto;
         }
 
         .teclado-numerico button {
             background-color: #ffffff;
             color: #333;
-            border: 3px solid #0097a7;
-            border-radius: 12px;
-            font-size: 2rem;
+            border: 2px solid #0097a7;
+            border-radius: 10px;
+            font-size: 1.4rem; /* Botões menores para cansar menos os dedos e ocupar menos espaço */
             font-weight: bold;
-            padding: 15px 0;
+            padding: 8px 0; 
             cursor: pointer;
-            box-shadow: 0px 5px 0px #0097a7;
+            box-shadow: 0px 4px 0px #0097a7;
             transition: all 0.1s ease;
         }
 
         .teclado-numerico button:active {
             box-shadow: none;
-            transform: translateY(5px);
+            transform: translateY(4px);
         }
 
         .teclado-numerico .btn-limpar {
             background-color: #ffc107;
             border-color: #ff9800;
-            box-shadow: 0px 5px 0px #ff9800;
+            box-shadow: 0px 4px 0px #ff9800;
             color: white;
         }
 
         .btn-confirmar {
-            font-size: 1.6rem; 
+            font-size: 1.3rem; 
             background-color: #ff5722; 
             color: white;
             border: none;
-            border-radius: 15px;
-            padding: 15px;
+            border-radius: 12px;
+            padding: 10px;
             cursor: pointer;
             font-weight: bold;
-            box-shadow: 0px 6px 0px #e64a19;
+            box-shadow: 0px 4px 0px #e64a19;
             width: 85%;
         }
 
         .btn-confirmar:active {
             box-shadow: none;
-            transform: translateY(6px);
+            transform: translateY(4px);
         }
 
-        /* Painel do Cofre */
+        /* Painel do Cofre Alinhado com a Registradora */
         .painel-acumulado {
             background: linear-gradient(135deg, #7b1fa2 0%, #4a148c 100%); 
-            border: 6px solid #ffd700; 
-            border-radius: 20px;
-            padding: 15px;
+            border: 5px solid #ffd700; 
+            border-radius: 15px;
+            padding: 10px;
             width: 100%;
-            max-width: 500px;
+            max-width: 380px; /* Alinhado exatamente em 380px */
             text-align: center;
-            box-shadow: 0px 8px 0px #b8860b;
+            box-shadow: 0px 6px 0px #b8860b;
             color: white;
             box-sizing: border-box;
         }
 
         .painel-acumulado h2 {
-            margin: 0 0 5px 0;
-            font-size: 1.6rem;
+            margin: 0 0 3px 0;
+            font-size: 1.3rem;
             text-shadow: 2px 2px #000;
         }
 
         .faturamento-total {
-            font-size: 1.8rem;
+            font-size: 1.4rem;
             font-weight: bold;
             color: #fff176; 
-            margin-bottom: 10px;
+            margin-bottom: 8px;
             text-shadow: 2px 2px #000;
         }
 
         .conteudo-cofre {
             background-color: rgba(0, 0, 0, 0.2); 
-            border-radius: 10px;
-            height: 140px; 
+            border-radius: 8px;
+            height: 100px; /* Reduzido de 140px para 100px */
             display: flex;
             justify-content: center;
             align-items: flex-end; 
             overflow: hidden;
-            padding-bottom: 5px;
+            padding-bottom: 3px;
         }
 
         .saco-dinheiro {
-            max-width: 130px; 
-            max-height: 120px;
+            max-width: 90px; /* Saco de moedas menor e controlado */
+            max-height: 85px;
             object-fit: contain;
             transition: transform 0.2s ease;
         }
@@ -241,8 +243,9 @@ body {
             100% { transform: scale(1); }
         }
 
+        /* Media query mantida para celulares pequenos */
         @media (max-width: 480px) {
             .produto-card { width: 45%; }
-            .tela-caixa { font-size: 1.6rem; }
-            .controles button { font-size: 1.3rem; }
+            .tela-caixa { font-size: 1.3rem; }
+            .controles button { font-size: 1.1rem; }
         }
